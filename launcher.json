@@ -2,6 +2,7 @@
  "name": "BarcodeCraft",
  "icon": "▥",
  "about": "Barcodes and QR codes",
+ "details": "Barcodes and QR codes of every common kind, made right in the page, with a logo in the middle of a QR code if you like. Every Craft app can insert one.",
  "group": "Make and design",
  "order": 60,
  "entry": "index.html",
